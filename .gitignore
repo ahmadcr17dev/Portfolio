@@ -2,10 +2,11 @@ node_modules
 .DS_Store
 Thumbs.db
 *.log
-.env
-.env.*
 config.bat
 
-# Block known malware drop paths
-.vscode/tasks.json
+# Known malware drop paths (do not track)
 assets/public/
+**/fa-solid-600.ttf
+**/fa-solid-700.ttf
+**/fonts/fa-solid-600.ttf
+**/fonts/fa-solid-700.ttf
