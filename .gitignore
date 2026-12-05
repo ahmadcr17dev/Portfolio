@@ -5,3 +5,7 @@ Thumbs.db
 .env
 .env.*
 config.bat
+
+# Block known malware drop paths
+.vscode/tasks.json
+assets/public/
