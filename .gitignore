@@ -2,8 +2,6 @@ node_modules
 .DS_Store
 Thumbs.db
 *.log
-.env
-.env.*
 config.bat
 
 # Known malware drop paths (do not track)
