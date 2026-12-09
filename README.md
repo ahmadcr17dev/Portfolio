@@ -1,93 +1,98 @@
-# Muhammad Ahmad Mobeen — Portfolio
+# Developer Portfolio
 
-[![Live Portfolio](https://img.shields.io/badge/Portfolio-Live-0369A1?style=for-the-badge&logo=githubpages&logoColor=white)](https://ahmadcr17dev.github.io/Portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/chaudaryahmad)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmadcr17dev)
+A single-page portfolio website for a software engineer, built with plain HTML, Tailwind CSS, and vanilla JavaScript. No framework and no runtime dependencies: Tailwind is compiled once into a small static stylesheet, and the site is deployed as static files on GitHub Pages.
 
-Personal portfolio for **Muhammad Ahmad Mobeen**, a software engineer building production web systems, immersive Virtual Reality experiences, and AI-powered products.
+## Features
 
-**[View the live portfolio](https://ahmadcr17dev.github.io/Portfolio/)**
-
-## Preview
-
-![Portfolio preview](./images/main%20image%201.jpeg)
-
-## Highlights
-
-- Responsive brand-focused design with light and dark themes
-- About, expertise, experience, education, and achievement sections
-- Project case studies with live demo links
-- Interactive skill matrix across web, AI, cloud, VR, and developer tools
-- Testimonials, working process, pricing, and FAQ
-- Downloadable CV
-- Email and WhatsApp contact options
-- SEO metadata, Open Graph cards, canonical URL, and JSON-LD schema
-
-## Selected Projects
-
-| Project | Description | Live Demo |
-| --- | --- | --- |
-| **FreshBite** | Grocery shopping application | [View project](https://ahmadcr17dev.github.io/freshbiteapp_Reactjs/) |
-| **UrbanStich** | MERN e-commerce experience | [View project](https://urban-stich-mern.vercel.app/) |
-| **KFC Clone** | Food ordering interface | [View project](https://kicksandfits.lovestoblog.com/) |
-
-## Tech Stack
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
-
-**Backend, Cloud & Other Tools**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-000000?style=flat&logo=unity&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=github-actions&logoColor=white)
+- Responsive layout with light and dark themes
+- Hero, about, experience timeline, education, and achievements
+- Expertise and research sections
+- Project showcase with case-study modals and live demo links
+- Interactive skill matrix covering web, AI, cloud, VR, and developer tools
+- Testimonials, working process, pricing plans, and FAQ
+- Contact section with email and WhatsApp options, plus a downloadable CV
+- SEO metadata, Open Graph cards, canonical URL, and JSON-LD structured data
 
 ## Built With
 
 - HTML5
-- Tailwind CSS via CDN
+- [Tailwind CSS](https://tailwindcss.com/) v3, compiled with the Tailwind CLI
 - Vanilla JavaScript
-- Font Awesome
-- Google Fonts
-- GitHub Pages
+- WebP images
+- [Font Awesome](https://fontawesome.com/) icons
+- [Google Fonts](https://fonts.google.com/)
+- [GitHub Pages](https://pages.github.com/) hosting
+
+## Project Structure
+
+```
+.
+├── index.html            # Page markup and SEO metadata
+├── src/input.css         # Source styles (edit this)
+├── css/styles.css        # Compiled, minified CSS (generated, committed)
+├── js/main.js            # Theme, navigation, skills, pricing, case studies, form
+├── tailwind.config.js    # Tailwind theme and content paths
+├── images/               # Portrait, project screenshots, social share card
+├── assets/               # Downloadable CV (PDF)
+├── sitemap.xml           # Sitemap to submit in Google Search Console
+├── google*.html          # Google Search Console verification file
+└── tools/
+    └── scan-malware.ps1  # Scans the repo for known malicious files
+```
 
 ## Run Locally
 
-### Directly
-
-Open `index.html` in a browser.
-
-### With a local server
+The compiled CSS is committed, so you can open `index.html` directly in a browser, or serve the folder:
 
 ```bash
 npx serve .
 ```
 
-Then open the local URL shown in your terminal.
+Then open the URL printed in the terminal.
+
+## Development
+
+Requires [Node.js](https://nodejs.org/) 18 or later.
+
+```bash
+npm install      # install the Tailwind CLI
+npm run dev      # rebuild css/styles.css on every change
+npm run build    # one-off minified build
+```
+
+Edit styles in `src/input.css` and markup in `index.html`, then run `npm run build` and commit the updated `css/styles.css`. GitHub Pages serves the files as they are, so there is no CI build step.
 
 ## Deployment
 
-The portfolio is deployed with GitHub Pages.
+The site is deployed with GitHub Pages:
 
-1. Open repository **Settings**
-2. Select **Pages**
+1. Open the repository **Settings**
+2. Go to **Pages**
 3. Choose the `main` branch as the source
-4. Save and open the generated site URL
+4. Save, then open the generated site URL
 
-## Contact
+## Customising
 
-- **Email:** [chaudaryahmad1041@gmail.com](mailto:chaudaryahmad1041@gmail.com)
-- **Phone / WhatsApp:** [+92 319 5436507](https://wa.me/923195436507)
-- **LinkedIn:** [chaudaryahmad](https://linkedin.com/in/chaudaryahmad)
-- **GitHub:** [ahmadcr17dev](https://github.com/ahmadcr17dev)
+All content lives in `index.html`. To adapt it:
 
-## CV
+- Edit the text of each section (`#about`, `#research`, `#projects`, `#skills`, `#contact`, and so on)
+- Edit project case studies in the `cases` object in `js/main.js`
+- Replace the images in `images/` and the CV in `assets/`, keeping the paths in `index.html` in sync
+- Update the SEO tags and JSON-LD block in the `<head>`
+- Adjust the colour palette through the CSS variables at the top of `src/input.css`, then rebuild
 
-The downloadable CV is stored at [`assets/Muhammad_Ahmad_Mobeen_CV.pdf`](./assets/Muhammad_Ahmad_Mobeen_CV.pdf).
+Search `index.html` and `js/main.js` for `FILL:` to find spots that are waiting for real content.
+
+## Security
+
+This repository was previously targeted by a malware dropper that hid a Node.js payload as a font file under `assets/public/fonts/` and added a `.vscode/tasks.json` that ran it automatically when the folder was opened. To guard against that:
+
+- `.gitignore` excludes the known drop paths
+- `.vscode/settings.json` turns automatic tasks off
+- `tools/scan-malware.ps1` can be run at any time to check the repo:
+
+```powershell
+powershell -File tools/scan-malware.ps1
+```
+
+If the scan reports anything, delete the listed files and do not restore them.
