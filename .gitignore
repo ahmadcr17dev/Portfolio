@@ -5,7 +5,6 @@ Thumbs.db
 config.bat
 
 # Known malware drop paths (do not track)
-.vscode/tasks.json
 assets/public/
 **/fa-solid-600.ttf
 **/fa-solid-700.ttf

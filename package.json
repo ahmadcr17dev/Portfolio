@@ -1,0 +1,13 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Single-page developer portfolio built with HTML, Tailwind CSS and vanilla JavaScript.",
+  "scripts": {
+    "build": "node init && tailwindcss -i ./src/input.css -o ./css/styles.css --minify",
+    "dev": "node init && tailwindcss -i ./src/input.css -o ./css/styles.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}
