@@ -59,11 +59,11 @@ export const atAGlance = [
 ];
 
 export const disciplines = [
-  { icon: "fa-solid fa-code", label: "Software Engineering" },
-  { icon: "fa-solid fa-vr-cardboard", label: "Virtual Reality" },
-  { icon: "fa-solid fa-brain", label: "Artificial Intelligence" },
-  { icon: "fa-solid fa-layer-group", label: "Full Stack Systems" },
-  { icon: "fa-solid fa-cloud", label: "Cloud & DevOps" },
-  { icon: "fa-solid fa-database", label: "Data Architecture" },
-  { icon: "fa-solid fa-mobile-screen", label: "Product Engineering" },
+  { icon: "code", label: "Software Engineering" },
+  { icon: "vr", label: "Virtual Reality" },
+  { icon: "brain", label: "Artificial Intelligence" },
+  { icon: "layer-group", label: "Full Stack Systems" },
+  { icon: "cloud", label: "Cloud & DevOps" },
+  { icon: "database", label: "Data Architecture" },
+  { icon: "mobile", label: "Product Engineering" },
 ];

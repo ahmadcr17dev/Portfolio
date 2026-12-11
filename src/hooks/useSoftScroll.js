@@ -16,6 +16,11 @@ export function useSoftScroll() {
       const startY = window.scrollY;
       const distance = targetY - startY;
       if (Math.abs(distance) < 2) return;
+      // Visitors who ask for reduced motion jump straight to the section.
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        window.scrollTo(0, targetY);
+        return;
+      }
       const start = performance.now();
       cancelAnimationFrame(frameId);
 
@@ -41,6 +46,10 @@ export function useSoftScroll() {
       const duration = Math.min(1400, Math.max(650, Math.abs(top - window.scrollY) * 0.55));
       scrollTo(Math.max(0, top), duration);
       history.pushState(null, "", href);
+
+      // Move keyboard focus to the section too, so the next Tab continues from there.
+      if (!target.hasAttribute("tabindex")) target.setAttribute("tabindex", "-1");
+      target.focus({ preventScroll: true });
     };
 
     document.addEventListener("click", onClick);

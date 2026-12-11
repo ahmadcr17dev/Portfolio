@@ -2,6 +2,7 @@ import { useCallback, useState } from "react";
 import { projects } from "../../data/projects";
 import { asset, site } from "../../data/site";
 import { CaseStudyModal } from "../ui/CaseStudyModal";
+import { Icon } from "../ui/Icon";
 
 function ProjectVisual({ project }) {
   if (project.image) {
@@ -44,20 +45,37 @@ function ProjectCard({ project, delay, onOpen }) {
       <p>{project.summary}</p>
       <span className="project-outcome">{project.outcome}</span>
       <div className="project-actions">
-        <button type="button" className="project-link case-trigger" onClick={onOpen}>
+        <button
+          type="button"
+          className="project-link case-trigger"
+          onClick={onOpen}
+          aria-label={`Case study: ${project.title}`}
+        >
           Case study
-          <i className="fa-solid fa-arrow-right text-xs" />
+          <Icon name="arrow-right" className="text-xs" />
         </button>
         {project.live && (
-          <a href={project.live} target="_blank" rel="noopener" className="project-link">
+          <a
+            href={project.live}
+            target="_blank"
+            rel="noopener"
+            className="project-link"
+            aria-label={`Live demo: ${project.title} (opens in a new tab)`}
+          >
             Live demo
-            <i className="fa-solid fa-arrow-up-right-from-square text-xs" />
+            <Icon name="external" className="text-xs" />
           </a>
         )}
         {project.code && (
-          <a href={project.code} target="_blank" rel="noopener" className="project-link">
+          <a
+            href={project.code}
+            target="_blank"
+            rel="noopener"
+            className="project-link"
+            aria-label={`Code: ${project.title} on GitHub (opens in a new tab)`}
+          >
             Code
-            <i className="fab fa-github text-xs" />
+            <Icon name="github" className="text-xs" />
           </a>
         )}
       </div>
@@ -74,7 +92,7 @@ export function Projects() {
       <div className="site-wrap">
         <div className="max-w-3xl mb-14 lg:mb-16 reveal">
           <p className="section-kicker mb-4">Selected work</p>
-          <h2 className="font-display text-4xl md:text-5xl font-semibold tracking-tight text-ink leading-tight">
+          <h2 className="font-display text-3xl md:text-4xl font-semibold tracking-tight text-ink leading-tight">
             Projects that prove the stack
           </h2>
           <p className="mt-5 text-muted text-lg leading-relaxed">
@@ -96,7 +114,7 @@ export function Projects() {
 
         <div className="mt-16 text-center reveal">
           <a href={site.github} target="_blank" rel="noopener" className="btn-ghost">
-            <i className="fab fa-github" />
+            <Icon name="github" />
             All repositories on GitHub
           </a>
         </div>

@@ -5,16 +5,17 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        display: ["Fraunces", "Georgia", "serif"],
-        sans: ["Figtree", "sans-serif"],
+        display: ["JetBrains Mono", "ui-monospace", "monospace"],
+        sans: ["IBM Plex Sans", "system-ui", "sans-serif"],
       },
+      // Fallbacks only: the live theme values come from CSS variables in index.css.
       colors: {
         ink: "#0F172A",
-        muted: "#64748B",
-        paper: "#F1F5F9",
+        muted: "#475569",
+        paper: "#F8FAFC",
         surface: "#FFFFFF",
-        accent: "#0369A1",
-        line: "#D0D8E4",
+        accent: "#15803D",
+        line: "#E2E8F0",
       },
     },
   },

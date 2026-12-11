@@ -1,4 +1,5 @@
 import { asset, fullName, heroMetrics, site } from "../../data/site";
+import { Icon } from "../ui/Icon";
 
 export function Hero() {
   return (
@@ -27,7 +28,7 @@ export function Hero() {
           <div className="mt-8 sm:mt-10 flex flex-col sm:flex-row sm:flex-wrap gap-3 hero-rise hero-rise-d3">
             <a href="#projects" className="btn-primary">
               View selected work
-              <i className="fa-solid fa-arrow-right text-xs" />
+              <Icon name="arrow-right" className="text-xs" />
             </a>
             <a href="#expertise" className="btn-ghost">
               Explore expertise
@@ -39,22 +40,22 @@ export function Hero() {
               rel="noopener"
               className="btn-ghost"
             >
-              <i className="fa-solid fa-file-arrow-down text-xs" />
+              <Icon name="download" className="text-xs" />
               Download CV
             </a>
           </div>
 
           <div className="hero-social hero-rise hero-rise-d3">
             <a href={site.linkedin} target="_blank" rel="noopener">
-              <i className="fab fa-linkedin-in" />
+              <Icon name="linkedin" />
               LinkedIn
             </a>
             <a href={site.github} target="_blank" rel="noopener">
-              <i className="fab fa-github" />
+              <Icon name="github" />
               GitHub
             </a>
             <a href={site.whatsapp} target="_blank" rel="noopener">
-              <i className="fab fa-whatsapp" />
+              <Icon name="whatsapp" />
               WhatsApp
             </a>
           </div>

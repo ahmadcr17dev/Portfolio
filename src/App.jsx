@@ -24,9 +24,12 @@ export default function App() {
 
   return (
     <>
+      <a href="#main" className="skip-link">
+        Skip to main content
+      </a>
       <div className="page">
         <Navbar onToggleTheme={toggleTheme} />
-        <main>
+        <main id="main">
           <Hero />
           <DisciplineRail />
           <About />
