@@ -1,98 +1,96 @@
-# Developer Portfolio
+<div align="center">
 
-A single-page portfolio website for a software engineer, built with plain HTML, Tailwind CSS, and vanilla JavaScript. No framework and no runtime dependencies: Tailwind is compiled once into a small static stylesheet, and the site is deployed as static files on GitHub Pages.
+# Muhammad Ahmad Mobeen
 
-## Features
+**Software Engineer · Virtual Reality · Artificial Intelligence**
 
-- Responsive layout with light and dark themes
-- Hero, about, experience timeline, education, and achievements
-- Expertise and research sections
-- Project showcase with case-study modals and live demo links
-- Interactive skill matrix covering web, AI, cloud, VR, and developer tools
-- Testimonials, working process, pricing plans, and FAQ
-- Contact section with email and WhatsApp options, plus a downloadable CV
-- SEO metadata, Open Graph cards, canonical URL, and JSON-LD structured data
+I build production web systems, immersive VR training, and AI-powered products, engineered end to end.
 
-## Built With
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-chaudaryahmad-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/chaudaryahmad)
+[![GitHub](https://img.shields.io/badge/GitHub-ahmadcr17dev-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ahmadcr17dev)
+![Open to work](https://img.shields.io/badge/Open_to-Full--time_%26_Freelance-16A34A?style=flat-square)
 
-- HTML5
-- [Tailwind CSS](https://tailwindcss.com/) v3, compiled with the Tailwind CLI
-- Vanilla JavaScript
-- WebP images
-- [Font Awesome](https://fontawesome.com/) icons
-- [Google Fonts](https://fonts.google.com/)
-- [GitHub Pages](https://pages.github.com/) hosting
+</div>
 
-## Project Structure
+---
 
-```
-.
-├── index.html            # Page markup and SEO metadata
-├── src/input.css         # Source styles (edit this)
-├── css/styles.css        # Compiled, minified CSS (generated, committed)
-├── js/main.js            # Theme, navigation, skills, pricing, case studies, form
-├── tailwind.config.js    # Tailwind theme and content paths
-├── images/               # Portrait, project screenshots, social share card
-├── assets/               # Downloadable CV (PDF)
-├── sitemap.xml           # Sitemap to submit in Google Search Console
-├── google*.html          # Google Search Console verification file
-└── tools/
-    └── scan-malware.ps1  # Scans the repo for known malicious files
-```
+## About Me
 
-## Run Locally
+I'm a results-driven Software Engineer with 2+ years of shipping production systems across web, immersive VR, and AI-assisted products. I build with Next.js, React, Node.js, TypeScript, and the MERN stack, then extend into Unity-based VR training and intelligent features that make products sharper and more useful.
 
-The compiled CSS is committed, so you can open `index.html` directly in a browser, or serve the folder:
+From e-commerce platforms and customer portals to surgical VR simulation, I care about clean architecture, measurable performance, and interfaces people actually enjoy using.
 
-```bash
-npx serve .
-```
+- 🧑‍💻 Software Engineer at **TECFOLK**
+- 🔬 Two research papers in progress on Trustworthy AI and IoT intrusion detection
+- 🏆 Top 10 finalist in a nationwide ideathon
+- 🎓 BS Computer Science, CGPA 3.44
 
-Then open the URL printed in the terminal.
+## What I Work On
 
-## Development
+| Area | Focus |
+| --- | --- |
+| **Software Engineering** | Architecture, APIs, authentication, performance, SEO, and frontends that scale with the business |
+| **Virtual Reality** | Training and simulation in Unity, Blender, and Meta Quest, built around skill practice and measurable outcomes |
+| **Artificial Intelligence** | LLM integration, prompt-driven features, and automated workflows inside real products |
+| **Full Stack & Cloud** | MERN platforms, REST APIs, JWT auth, CI/CD, and deployments on Vercel, Render, and AWS |
+| **Product & Commerce** | WordPress, WooCommerce, and custom React storefronts tuned for conversion and mobile UX |
 
-Requires [Node.js](https://nodejs.org/) 18 or later.
+## Experience
 
-```bash
-npm install      # install the Tailwind CLI
-npm run dev      # rebuild css/styles.css on every change
-npm run build    # one-off minified build
-```
+**Software Engineer · TECFOLK** · *May 2026 – Present*
+- Build and maintain scalable full-stack web apps with Next.js, React, Node.js, Express, MongoDB, and TypeScript, with REST APIs and JWT authentication
+- Optimize performance and SEO, deploy on Vercel and Render, and automate CI/CD with GitHub Actions
+- Work in Agile teams with Git, within sprint timelines
 
-Edit styles in `src/input.css` and markup in `index.html`, then run `npm run build` and commit the updated `css/styles.css`. GitHub Pages serves the files as they are, so there is no CI build step.
+**Web Developer · Friend's Vision** · *Jan 2024 – Jan 2026*
+- Built responsive WordPress and React websites, including custom pages, themes, and WooCommerce stores
+- Optimized SEO and performance, managed deployments, and took part in code reviews
 
-## Deployment
+## Research
 
-The site is deployed with GitHub Pages:
+**Trustworthy AI for Cybersecurity: Explainability, Robustness, and Privacy** · *Systematic literature review, in progress*
 
-1. Open the repository **Settings**
-2. Go to **Pages**
-3. Choose the `main` branch as the source
-4. Save, then open the generated site URL
+A structured review of how explainability, adversarial robustness, and privacy-preserving learning are studied across intrusion detection, malware analysis, and anomaly detection.
 
-## Customising
+**Lightweight Federated Intrusion Detection with Post-hoc Explainability for Resource-Constrained IoT Networks** · *Empirical study, in progress*
 
-All content lives in `index.html`. To adapt it:
+A compact federated IDS for IoT devices that can't afford heavy models: about 91.4% accuracy across non-IID clients, low latency and memory use, and SHAP explanations analysts can act on.
 
-- Edit the text of each section (`#about`, `#research`, `#projects`, `#skills`, `#contact`, and so on)
-- Edit project case studies in the `cases` object in `js/main.js`
-- Replace the images in `images/` and the CV in `assets/`, keeping the paths in `index.html` in sync
-- Update the SEO tags and JSON-LD block in the `<head>`
-- Adjust the colour palette through the CSS variables at the top of `src/input.css`, then rebuild
+## Featured Projects
 
-Search `index.html` and `js/main.js` for `FILL:` to find spots that are waiting for real content.
+| Project | What it is | Stack |
+| --- | --- | --- |
+| **LAPSSIM** | VR simulator for SILS appendectomy training, with skill-tracking metrics for risk-free practice | Unity · C# · Blender · Meta Quest |
+| **Federated IoT Intrusion Detection** | Lightweight federated IDS with SHAP explanations for constrained IoT devices | Federated Learning · XAI · Python |
+| **[UrbanStich](https://urban-stich-mern.vercel.app/)** | Fashion e-commerce with cart, product admin, and sales charts | MERN |
+| **[FreshBite](https://ahmadcr17dev.github.io/freshbiteapp_Reactjs/)** | Grocery ordering with real-time data, auth, and a mobile-first flow | React · Firebase · Tailwind |
+| **[Food Ordering Platform](https://kicksandfits.lovestoblog.com/)** | Quick-service ordering: catalogue, cart, and checkout over REST APIs | MERN · Tailwind |
 
-## Security
+## Skills
 
-This repository was previously targeted by a malware dropper that hid a Node.js payload as a font file under `assets/public/fonts/` and added a `.vscode/tasks.json` that ran it automatically when the folder was opened. To guard against that:
+- **Frontend:** React · Next.js · TypeScript · JavaScript · Tailwind CSS · HTML5 · Vite
+- **Backend & Data:** Node.js · Express · REST APIs · JWT · MongoDB · MySQL · Firestore
+- **AI:** LLM APIs · Prompt Systems · AI Workflows · Python · RAG basics
+- **Cloud & DevOps:** Vercel · Render · GitHub Actions · AWS EC2 / S3
+- **VR & 3D:** Unity · C# · Meta Quest · Blender
+- **Tools & CMS:** Git · WordPress · WooCommerce · Figma · Postman · Agile / Scrum
 
-- `.gitignore` excludes the known drop paths
-- `.vscode/settings.json` turns automatic tasks off
-- `tools/scan-malware.ps1` can be run at any time to check the repo:
+## Education & Achievements
 
-```powershell
-powershell -File tools/scan-malware.ps1
-```
+- 🎓 **BS Computer Science**, Institute of Space Technology (KICSIT Kahuta Campus) · 2022 – 2026 · CGPA 3.44
+- 📘 **FSc Pre-Medical**, Punjab Group of Colleges · 2018 – 2020 · 89%
+- 🥈 **Runner-Up**, Speed Programming, RWU · 2023
+- 🥉 **3rd Rank**, Computing Quiz, CUST IT Cup · 2025
+- 🏅 **Top 10 Finalist**, NIC Project Ideathon (nationwide) · 2025
 
-If the scan reports anything, delete the listed files and do not restore them.
+## About This Site
+
+This repository is my personal portfolio, built with React, Vite, and Tailwind CSS. It is a static site with no database or backend.
+
+---
+
+<div align="center">
+
+**Let's build what's next.** Reach me on [LinkedIn](https://linkedin.com/in/chaudaryahmad).
+
+</div>

@@ -1,4 +1,3 @@
-
 export const domains = [
   {
     name: "Software Engineering",

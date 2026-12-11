@@ -1,4 +1,3 @@
-
 export const skillDomains = [
   {
     id: "frontend",

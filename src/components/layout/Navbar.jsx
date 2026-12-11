@@ -1,6 +1,6 @@
 import { useState } from "react";
-import { mobileNavLinks, navLinks, site } from "../data/site";
-import { useActiveSection, useScrolled } from "../hooks/useScroll";
+import { mobileNavLinks, navLinks, site } from "../../data/site";
+import { useActiveSection, useScrolled } from "../../hooks/useScroll";
 
 function ThemeToggle({ onClick }) {
   return (

@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { skillDomains } from "../data/skills";
+import { skillDomains } from "../../data/skills";
 
 /** Meter bar that animates from 0 to its level each time its panel opens. */
 function Meter({ meter, active }) {

@@ -1,7 +1,7 @@
 import { useCallback, useState } from "react";
-import { projects } from "../data/projects";
-import { asset, site } from "../data/site";
-import { CaseStudyModal } from "./CaseStudyModal";
+import { projects } from "../../data/projects";
+import { asset, site } from "../../data/site";
+import { CaseStudyModal } from "../ui/CaseStudyModal";
 
 function ProjectVisual({ project }) {
   if (project.image) {

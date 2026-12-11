@@ -1,13 +1,6 @@
 import { useState } from "react";
-import {
-  currencies,
-  faqs,
-  hourlyRatePkr,
-  pricingPlans,
-  processSteps,
-  testimonials,
-} from "../data/services";
-import { SectionIntro } from "./SectionIntro";
+import { currencies, hourlyRatePkr, pricingPlans } from "../../data/services";
+import { SectionIntro } from "../ui/SectionIntro";
 
 const CURRENCY_KEY = "pricing-currency";
 
@@ -28,54 +21,6 @@ function formatPrice(pkr, currency) {
 function savedCurrency() {
   const saved = localStorage.getItem(CURRENCY_KEY);
   return saved && saved in currencies ? saved : "PKR";
-}
-
-export function Testimonials() {
-  return (
-    <section id="proof" className="py-24 lg:py-32 border-t border-line bg-surface/60">
-      <div className="site-wrap">
-        <SectionIntro
-          kicker="Social proof"
-          title="How collaborators describe the work"
-          intro="Straight feedback from people who worked with me — on delivery, communication, and whether the final product actually helped."
-        />
-        <div className="quote-grid">
-          {testimonials.map((item, index) => (
-            <article className="quote-item reveal" data-delay={index + 1} key={item.name}>
-              <blockquote>“{item.quote}”</blockquote>
-              <footer>
-                <strong>{item.name}</strong>
-                {item.context}
-              </footer>
-            </article>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-}
-
-export function Process() {
-  return (
-    <section id="process" className="py-24 lg:py-32 border-t border-line">
-      <div className="site-wrap">
-        <SectionIntro
-          kicker="How we work"
-          title="A clear path from brief to launch"
-          intro="No guessing games. You always know the next step, the timeline, and what you’re paying for."
-        />
-        <div className="process-grid">
-          {processSteps.map((step, index) => (
-            <article className="process-step reveal" data-delay={(index % 3) + 1} key={step.title}>
-              <span className="process-num">{String(index + 1).padStart(2, "0")}</span>
-              <h3>{step.title}</h3>
-              <p>{step.copy}</p>
-            </article>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
 }
 
 export function Pricing() {
@@ -152,29 +97,6 @@ export function Pricing() {
           </a>
           .
         </p>
-      </div>
-    </section>
-  );
-}
-
-export function FaqSection() {
-  return (
-    <section id="faq" className="py-24 lg:py-32 border-t border-line bg-surface/60">
-      <div className="site-wrap">
-        <SectionIntro
-          kicker="FAQ"
-          title="Questions clients ask first"
-          intro="Straight answers on timelines, payment, revisions, and what I don’t take on."
-          className="gap-8 lg:gap-12 mb-10 lg:mb-12"
-        />
-        <div className="faq-list reveal" data-delay="1">
-          {faqs.map((faq, index) => (
-            <details className="faq-item" open={index === 0} key={faq.question}>
-              <summary>{faq.question}</summary>
-              <p className="faq-body">{faq.answer}</p>
-            </details>
-          ))}
-        </div>
       </div>
     </section>
   );

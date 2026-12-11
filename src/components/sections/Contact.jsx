@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
-import { budgetRanges, projectTypes } from "../data/services";
-import { fullName, site } from "../data/site";
+import { budgetRanges, projectTypes } from "../../data/services";
+import { site } from "../../data/site";
 
 const labelClass = "block text-xs font-semibold text-muted mb-2";
 const required = <span className="text-accent">*</span>;
@@ -179,50 +179,5 @@ export function Contact() {
         </div>
       </div>
     </section>
-  );
-}
-
-export function Footer() {
-  const linkClass = "text-sm font-semibold text-muted hover:text-accent transition-colors";
-  return (
-    <footer className="border-t border-line py-10">
-      <div className="site-wrap flex flex-col sm:flex-row items-center justify-between gap-6">
-        <p className="font-display text-base sm:text-lg font-semibold text-ink uppercase tracking-wide">
-          {site.firstName} <span className="text-accent">{site.lastName}</span>
-        </p>
-        <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-5">
-          <a href={site.linkedin} target="_blank" rel="noopener" className={linkClass}>
-            LinkedIn
-          </a>
-          <a href={site.github} target="_blank" rel="noopener" className={linkClass}>
-            GitHub
-          </a>
-          <a href={site.whatsapp} target="_blank" rel="noopener" className={linkClass}>
-            WhatsApp
-          </a>
-          <a href={`mailto:${site.email}`} className={linkClass}>
-            Email
-          </a>
-        </div>
-        <p className="text-sm text-muted text-center sm:text-right">
-          &copy; {new Date().getFullYear()} {fullName} — Software · VR · AI.
-        </p>
-      </div>
-    </footer>
-  );
-}
-
-export function WhatsAppButton() {
-  return (
-    <a
-      href={site.whatsapp}
-      className="wa-float"
-      target="_blank"
-      rel="noopener"
-      aria-label="Chat on WhatsApp"
-      title="Chat on WhatsApp"
-    >
-      <i className="fab fa-whatsapp" />
-    </a>
   );
 }

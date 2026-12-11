@@ -1,5 +1,5 @@
-import { achievements, education, experience } from "../data/career";
-import { aboutHighlights, atAGlance, site } from "../data/site";
+import { achievements, education, experience } from "../../data/career";
+import { aboutHighlights, atAGlance, site } from "../../data/site";
 
 const contactLinkClass = "block text-ink hover:text-accent transition-colors";
 
