@@ -5,13 +5,14 @@
   "type": "module",
   "description": "Developer portfolio built with React, Vite and Tailwind CSS.",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "react-icons": "^5.7.0"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^6.3.1",

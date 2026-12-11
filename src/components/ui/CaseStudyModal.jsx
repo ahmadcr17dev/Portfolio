@@ -1,11 +1,13 @@
 import { useEffect, useRef } from "react";
+import { Icon } from "./Icon";
 
 /** Shows a project's case study; `project` is null while the dialog is closed. */
 export function CaseStudyModal({ project, onClose }) {
   const closeButton = useRef(null);
+  const dialog = useRef(null);
   const open = project !== null;
 
-  // Lock page scroll, move focus into the dialog, and close on Escape.
+  // Lock page scroll, move focus into the dialog, keep Tab inside it, and close on Escape.
   useEffect(() => {
     if (!open) return;
     const previousFocus = document.activeElement;
@@ -13,7 +15,21 @@ export function CaseStudyModal({ project, onClose }) {
     closeButton.current?.focus();
 
     const onKey = (event) => {
-      if (event.key === "Escape") onClose();
+      if (event.key === "Escape") {
+        onClose();
+        return;
+      }
+      if (event.key !== "Tab" || !dialog.current) return;
+      const focusable = dialog.current.querySelectorAll("a[href], button:not([disabled])");
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
     };
     document.addEventListener("keydown", onKey);
     return () => {
@@ -38,7 +54,7 @@ export function CaseStudyModal({ project, onClose }) {
       }}
     >
       {project && study && (
-        <div className="case-dialog">
+        <div className="case-dialog" ref={dialog}>
           <div className="case-dialog-top">
             <h3 id="case-title">{project.title}</h3>
             <button
@@ -48,7 +64,7 @@ export function CaseStudyModal({ project, onClose }) {
               aria-label="Close case study"
               onClick={onClose}
             >
-              <i className="fa-solid fa-xmark" />
+              <Icon name="close" />
             </button>
           </div>
           <p className="case-meta">{study.meta}</p>
@@ -77,7 +93,7 @@ export function CaseStudyModal({ project, onClose }) {
           <div className="case-actions">
             {project.live ? (
               <a className="btn-primary" href={project.live} target="_blank" rel="noopener">
-                Open live demo <i className="fa-solid fa-arrow-up-right-from-square text-xs" />
+                Open live demo <Icon name="external" className="text-xs" />
               </a>
             ) : (
               <a className="btn-primary" href="#contact" onClick={onClose}>
@@ -86,7 +102,7 @@ export function CaseStudyModal({ project, onClose }) {
             )}
             {project.code && (
               <a className="btn-primary" href={project.code} target="_blank" rel="noopener">
-                View code <i className="fab fa-github text-xs" />
+                View code <Icon name="github" className="text-xs" />
               </a>
             )}
             <button type="button" className="btn-ghost" onClick={onClose}>

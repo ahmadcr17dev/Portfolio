@@ -1,6 +1,7 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { mobileNavLinks, navLinks, site } from "../../data/site";
 import { useActiveSection, useScrolled } from "../../hooks/useScroll";
+import { Icon } from "../ui/Icon";
 
 function ThemeToggle({ onClick }) {
   return (
@@ -11,8 +12,8 @@ function ThemeToggle({ onClick }) {
       title="Toggle theme"
       onClick={onClick}
     >
-      <i className="fa-solid fa-moon icon-moon" />
-      <i className="fa-solid fa-sun icon-sun" />
+      <Icon name="moon" className="icon-moon" />
+      <Icon name="sun" className="icon-sun" />
     </button>
   );
 }
@@ -23,8 +24,24 @@ export function Navbar({ onToggleTheme }) {
   const activeSection = useActiveSection();
   const closeMenu = () => setMenuOpen(false);
 
+  // Escape closes the mobile menu and returns focus to the menu button.
+  useEffect(() => {
+    if (!menuOpen) return;
+    const onKey = (event) => {
+      if (event.key !== "Escape") return;
+      setMenuOpen(false);
+      document.getElementById("burger")?.focus();
+    };
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, [menuOpen]);
+
   return (
-    <nav id="nav-bar" className={`fixed w-full z-50 top-0 left-0${scrolled ? " scrolled" : ""}`}>
+    <nav
+      id="nav-bar"
+      aria-label="Main"
+      className={`fixed w-full z-50 top-0 left-0${scrolled ? " scrolled" : ""}`}
+    >
       <div className="site-wrap flex items-center justify-between gap-3 h-16 xl:h-[72px]">
         <a
           href="#home"
@@ -58,12 +75,12 @@ export function Navbar({ onToggleTheme }) {
             id="burger"
             type="button"
             className="icon-btn"
-            aria-label="Toggle menu"
+            aria-label={menuOpen ? "Close menu" : "Open menu"}
             aria-expanded={menuOpen}
             aria-controls="mobile-nav"
             onClick={() => setMenuOpen((open) => !open)}
           >
-            <i className="fa-solid fa-bars text-lg" />
+            <Icon name="bars" className="text-lg" />
           </button>
         </div>
       </div>
@@ -84,10 +101,10 @@ export function Navbar({ onToggleTheme }) {
         ))}
         <div className="flex items-center gap-3 pt-3 mt-1 border-t border-line">
           <a href={site.linkedin} target="_blank" rel="noopener" className="icon-btn" aria-label="LinkedIn">
-            <i className="fab fa-linkedin-in text-lg" />
+            <Icon name="linkedin" className="text-lg" />
           </a>
           <a href={site.github} target="_blank" rel="noopener" className="icon-btn" aria-label="GitHub">
-            <i className="fab fa-github text-lg" />
+            <Icon name="github" className="text-lg" />
           </a>
         </div>
         <a href="#contact" className="btn-primary mt-3 w-full justify-center" onClick={closeMenu}>

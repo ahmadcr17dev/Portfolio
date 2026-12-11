@@ -1,5 +1,6 @@
 import { achievements, education, experience } from "../../data/career";
 import { aboutHighlights, atAGlance, site } from "../../data/site";
+import { Icon } from "../ui/Icon";
 
 const contactLinkClass = "block text-ink hover:text-accent transition-colors";
 
@@ -54,7 +55,7 @@ function EducationAndAchievements() {
           {education.map((item) => (
             <article className="edu-diploma" key={item.degree}>
               <p className="edu-year">
-                <i className={item.icon} /> {item.years}
+                <Icon name={item.icon} /> {item.years}
               </p>
               <h4>{item.degree}</h4>
               <p className="edu-school">{item.school}</p>
@@ -99,7 +100,7 @@ export function About() {
         <div className="grid lg:grid-cols-12 gap-12 lg:gap-16">
           <div className="lg:col-span-4 reveal">
             <p className="section-kicker mb-4">About</p>
-            <h2 className="font-display text-4xl md:text-5xl font-semibold tracking-tight text-ink leading-tight">
+            <h2 className="font-display text-3xl md:text-4xl font-semibold tracking-tight text-ink leading-tight">
               Engineer first.
               <br />
               Disciplines many.

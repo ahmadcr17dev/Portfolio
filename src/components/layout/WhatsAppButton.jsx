@@ -1,4 +1,5 @@
 import { site } from "../../data/site";
+import { Icon } from "../ui/Icon";
 
 export function WhatsAppButton() {
   return (
@@ -10,7 +11,7 @@ export function WhatsAppButton() {
       aria-label="Chat on WhatsApp"
       title="Chat on WhatsApp"
     >
-      <i className="fab fa-whatsapp" />
+      <Icon name="whatsapp" />
     </a>
   );
 }

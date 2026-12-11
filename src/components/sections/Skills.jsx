@@ -51,7 +51,7 @@ export function Skills() {
       <div className="site-wrap">
         <div className="max-w-3xl reveal">
           <p className="section-kicker mb-4">Toolkit</p>
-          <h2 className="font-display text-4xl md:text-5xl font-semibold tracking-tight text-ink leading-tight">
+          <h2 className="font-display text-3xl md:text-4xl font-semibold tracking-tight text-ink leading-tight">
             Skills across every layer
           </h2>
           <p className="mt-4 text-muted text-lg leading-relaxed max-w-2xl">

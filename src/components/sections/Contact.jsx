@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { budgetRanges, projectTypes } from "../../data/services";
 import { site } from "../../data/site";
+import { Icon } from "../ui/Icon";
 
 const labelClass = "block text-xs font-semibold text-muted mb-2";
 const required = <span className="text-accent">*</span>;
@@ -125,12 +126,12 @@ function ContactForm() {
       <div className="grid sm:grid-cols-2 gap-3">
         <button type="submit" value="email" className="w-full btn-primary justify-center py-3.5">
           <span>
-            <i className="fa-solid fa-paper-plane text-xs" /> Send by email
+            <Icon name="send" className="text-xs" /> Send by email
           </span>
         </button>
         <button type="submit" value="whatsapp" className="w-full btn-ghost justify-center py-3.5">
           <span>
-            <i className="fab fa-whatsapp" /> Send on WhatsApp
+            <Icon name="whatsapp" /> Send on WhatsApp
           </span>
         </button>
       </div>
@@ -154,7 +155,7 @@ export function Contact() {
         <div className="grid lg:grid-cols-12 gap-12 lg:gap-16">
           <div className="lg:col-span-5 reveal">
             <p className="section-kicker mb-4">Contact</p>
-            <h2 className="font-display text-4xl md:text-5xl font-semibold tracking-tight text-ink leading-tight">
+            <h2 className="font-display text-3xl md:text-4xl font-semibold tracking-tight text-ink leading-tight">
               Let's build what's next
             </h2>
             <p className="mt-5 text-muted text-lg leading-relaxed">

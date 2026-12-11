@@ -17,7 +17,7 @@ export function SectionIntro({
     <div className={`grid lg:grid-cols-12 ${className}`}>
       <div className={`${left} reveal`}>
         <p className="section-kicker mb-4">{kicker}</p>
-        <h2 className="font-display text-4xl md:text-5xl font-semibold tracking-tight text-ink leading-tight">
+        <h2 className="font-display text-3xl md:text-4xl font-semibold tracking-tight text-ink leading-tight">
           {title}
         </h2>
       </div>

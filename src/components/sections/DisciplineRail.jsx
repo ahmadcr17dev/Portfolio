@@ -1,4 +1,5 @@
 import { disciplines } from "../../data/site";
+import { Icon } from "../ui/Icon";
 
 /** Infinite marquee: the list is rendered twice so the CSS loop is seamless. */
 export function DisciplineRail() {
@@ -7,7 +8,7 @@ export function DisciplineRail() {
       <div className="discipline-track">
         {[...disciplines, ...disciplines].map((item, index) => (
           <span className="discipline-item" key={index}>
-            <i className={item.icon} /> <strong>{item.label}</strong>
+            <Icon name={item.icon} /> <strong>{item.label}</strong>
           </span>
         ))}
       </div>
