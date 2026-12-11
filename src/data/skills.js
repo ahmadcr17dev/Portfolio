@@ -1,0 +1,81 @@
+
+export const skillDomains = [
+  {
+    id: "frontend",
+    tab: "Frontend",
+    title: "Frontend Engineering",
+    focus: "Interface & UX",
+    intro: "Component systems, responsive layouts, and performant UI — built to feel sharp on every device.",
+    meters: [
+      { name: "React.js / Next.js", label: "Advanced", level: 92 },
+      { name: "TypeScript / JavaScript", label: "Advanced", level: 90 },
+      { name: "Tailwind / CSS Architecture", label: "Strong", level: 88 },
+    ],
+    extras: ["HTML5", "Bootstrap", "Vite", "Responsive Design", "SEO-friendly UI"],
+  },
+  {
+    id: "backend",
+    tab: "Backend & Data",
+    title: "Backend & Data",
+    focus: "APIs & Systems",
+    intro: "Reliable server logic, auth, and data layers for products that need to scale beyond a brochure site.",
+    meters: [
+      { name: "Node.js / Express", label: "Advanced", level: 90 },
+      { name: "REST APIs / JWT Auth", label: "Advanced", level: 88 },
+      { name: "MongoDB / MySQL", label: "Strong", level: 85 },
+    ],
+    extras: ["Firestore", "Architecture", "Query Optimization", "Microservices basics"],
+  },
+  {
+    id: "ai",
+    tab: "AI & Intelligence",
+    title: "AI & Intelligence",
+    focus: "Applied AI",
+    intro: "Practical AI features that plug into real products — assistants, automation, and smarter workflows.",
+    meters: [
+      { name: "LLM APIs / Prompt Systems", label: "Strong", level: 84 },
+      { name: "AI Workflows / Automation", label: "Strong", level: 82 },
+      { name: "Python for tooling", label: "Working", level: 75 },
+    ],
+    extras: ["RAG Basics", "Data Pipelines", "Product Integration"],
+  },
+  {
+    id: "cloud",
+    tab: "Cloud & DevOps",
+    title: "Cloud & DevOps",
+    focus: "Ship & Operate",
+    intro: "From local build to live release — hosting, pipelines, and monitoring that keep shipping predictable.",
+    meters: [
+      { name: "Vercel / Render", label: "Advanced", level: 90 },
+      { name: "GitHub Actions / CI/CD", label: "Strong", level: 86 },
+      { name: "AWS EC2 / S3", label: "Working", level: 78 },
+    ],
+    extras: ["Monitoring", "Environment Config", "Release Workflows"],
+  },
+  {
+    id: "vr",
+    tab: "VR & Immersive",
+    title: "VR & Immersive",
+    focus: "Spatial Experiences",
+    intro: "Training and simulation in Unity — focused on interaction, clarity, and measurable practice outcomes.",
+    meters: [
+      { name: "Unity / C#", label: "Strong", level: 85 },
+      { name: "Meta Quest / XR Interaction", label: "Strong", level: 82 },
+      { name: "Blender / 3D Assets", label: "Working", level: 74 },
+    ],
+    extras: ["3D Simulation", "Skill Metrics", "Training Scenarios"],
+  },
+  {
+    id: "tools",
+    tab: "Tools & CMS",
+    title: "Tools & CMS",
+    focus: "Delivery Stack",
+    intro: "Day-to-day engineering tools plus CMS and commerce platforms for faster client delivery.",
+    meters: [
+      { name: "Git / GitHub", label: "Advanced", level: 93 },
+      { name: "WordPress / WooCommerce", label: "Strong", level: 86 },
+      { name: "Figma / Collaboration", label: "Strong", level: 80 },
+    ],
+    extras: ["VS Code", "Postman", "Elementor", "Agile / Scrum"],
+  },
+];

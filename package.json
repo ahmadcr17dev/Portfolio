@@ -1,13 +1,23 @@
 {
   "name": "portfolio",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
-  "description": "Single-page developer portfolio built with HTML, Tailwind CSS and vanilla JavaScript.",
+  "type": "module",
+  "description": "Developer portfolio built with React, Vite and Tailwind CSS.",
   "scripts": {
-    "build": "tailwindcss -i ./src/input.css -o ./css/styles.css --minify",
-    "dev": "tailwindcss -i ./src/input.css -o ./css/styles.css --watch"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "tailwindcss": "^3.4.17"
+    "@vitejs/plugin-react": "^6.3.1",
+    "autoprefixer": "^10.7.1",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^3.4.19",
+    "vite": "^8.4.2"
   }
 }

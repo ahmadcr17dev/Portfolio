@@ -1,6 +1,5 @@
-/* Source styles. Edit this file, then run `npm run build` to regenerate css/styles.css.
-   Custom styles come first so Tailwind utilities can override them,
-   matching the cascade the site had with the Tailwind CDN. */
+/* Global styles. Custom styles come first so Tailwind utilities
+   (added at the bottom) can override them. */
 
 :root {
   --ink: #0f172a;
@@ -102,35 +101,31 @@ html.dark ::-webkit-scrollbar-thumb {
   background: #334155;
 }
 
-/* Themeable Tailwind color bridges */
-.bg-paper {
-  background-color: var(--paper) !important;
-}
-.bg-surface {
+/* Themeable Tailwind color bridges.
+   The `html` prefix keeps these selectors distinct from the utilities Tailwind
+   generates, so the CSS minifier cannot merge (and drop) them. */
+html .bg-surface {
   background-color: var(--surface) !important;
 }
-.text-ink {
+html .text-ink {
   color: var(--ink) !important;
 }
-.text-muted {
+html .text-muted {
   color: var(--muted) !important;
 }
-.text-accent {
+html .text-accent {
   color: var(--accent) !important;
 }
-.border-line {
+html .border-line {
   border-color: var(--line) !important;
 }
-.text-ink\/70 {
+html .text-ink\/70 {
   color: color-mix(in srgb, var(--ink) 70%, transparent) !important;
 }
-.bg-paper\/80 {
-  background-color: color-mix(in srgb, var(--paper) 80%, transparent) !important;
-}
-.bg-paper\/95 {
+html .bg-paper\/95 {
   background-color: color-mix(in srgb, var(--paper) 95%, transparent) !important;
 }
-.bg-surface\/60 {
+html .bg-surface\/60 {
   background-color: color-mix(in srgb, var(--surface) 60%, transparent) !important;
 }
 
